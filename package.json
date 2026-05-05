@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "export:customer-intelligence": "node scripts/export-customer-intelligence.mjs"
   },
   "dependencies": {
     "@radix-ui/react-select": "^2.2.6",
